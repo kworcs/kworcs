@@ -1,0 +1,36 @@
+# Python environments
+.venv/
+venv/
+myenv/
+my_venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+reports/
+
+# IDE
+.idea/
+
+# Application data
+timer_data/
+
+# Temporary files
+.trash/
+var/
+
+# Other
+pip/
+.pip/
+bin/
+vt-*

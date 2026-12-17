@@ -1,0 +1,17 @@
+obsidian_vault_name: dev_vault
+active_folder_in_obsidian_vault: Active
+update_obsidian: true
+no_obsidian_document_load: false
+default_timebox_length_seconds: 5
+absence_detection_service_threshold_seconds: 5
+absence_detection_service_poll_interval_seconds: 2
+obsidian_document_edit_location: head
+time_zone: Europe/Berlin
+number_of_recently_used_items: 25
+workbook_entry_title_hash_indent: 2
+app_language: English
+app_dialect: ''
+vault_language: English
+vault_dialect: ''
+task_tree_row_height: 30
+task_tree_indent: 28

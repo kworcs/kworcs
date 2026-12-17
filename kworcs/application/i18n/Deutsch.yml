@@ -1,0 +1,372 @@
+app:
+  name: Kworcs v{version}
+menu:
+  file:
+    title: Datei
+    import_text_hierarchy_to_new_root: Texthierarchie als neue Wurzel importieren
+    import_text_hierarchy_to_selected_task: Texthierarchie zu ausgewählte Aufgabe importieren
+    export_text_hierarchy: Texthierarchie exportieren
+    uncomplete_task: Aufgabe als nicht abgeschlossen markieren
+    test_data:
+      title: Testdaten
+      ABC123: ABC123
+    settings:
+      title: Einstellungen
+      app_language_settings:
+        title: App Sprache
+      vault_language_settings:
+        title: Vault Sprache
+      theme_settings:
+        title: Farbpalette
+    exit: Beenden...
+  recent:
+    title: Zuletzt verwendete Aufgaben
+  recent_kb_documents:
+    title: Letzte Wissensbank-Dokumente
+  domain:
+    title: Domain
+  view:
+    title: Ansicht
+    show_domain_explorer:
+      title: Domänenübersicht anzeigen
+    show_completed:
+      title: Abgeschlossene Aufgaben anzeigen
+  help:
+    title: Hilfe
+    about:
+      title: Über Kworcs
+      app_name: Kworcs
+      app_version: Version {semver_version_string}
+      description_1: System zur Orchestrierung von Wissensarbeit
+      description_2: "Namensherkunft: [K]nowledge [W]ork [Orc]hestration [S]ystem"
+      license_notice: Lizenziert unter der GNU Affero General Public License v3.0
+      license_link: https://www.gnu.org/licenses/agpl-3.0.en.html
+      links:
+        heading: Ressourcen
+        github:
+          text: GitHub-Startseite
+          url: github.com/kworcs/kworcs
+        issues:
+          text: Problem melden
+          url: https://github.com/kworcs/kworcs/issues
+        wiki:
+          text: Wiki
+          url: https://github.com/kworcs/kworcs/wiki
+    admin_settings:
+      title: Administratives Tab
+tabs:
+  workspace:
+    title: Plannung
+    context:
+      documents: Dokumente
+      properties: Eigenschaften
+      path: Pfad
+      open_tasks: Offene Aufgaben
+      closed_tasks: Abgeschlossene Aufgaben
+      total_tasks: Aufgaben insgesamt
+      operations: Aktionen
+      new_folder: Neuer Ordner
+      rename: Umbenennen
+      move_up: Nach oben verschieben
+      add_root_level_task: Aufgabe zur Stammebene hinzufügen
+      add_root_level_knowledgebase_folder: Ordner auf oberster Ebene der Wissensdatenbank hinzufügen
+      dissolve_domain: Domäne auflösen
+      delete: Löschen
+      empty: Leerer Kontext
+      status: Status
+      total_time: Gesamtzeit
+      current_timebox: Aktuelle Timebox
+      timebox_count: Anzahl Timeboxen
+      time_entry_count: Anzahl Zeiteinträge
+      complete_task: Aufgabe abschließen
+      open_document: Dokument öffnen
+      open_workbook_document: Arbeitsbuch Dokument öffnen
+      open_reference_document: Referenze Dokument öffnen
+      open_journal_document: Tagesbuch Dokument öffnen
+      create_subtask: Unteraufgabe erstellen
+      change_parent: Übergeordnetes Element ändern
+      set_projection: Projektion festlegen
+      cut: Ausschneiden
+      copy: Kopieren
+      paste: Einfügen
+      end_timebox: Timebox beenden
+      start_timebox: Timebox starten
+      disable_absence_detection: Abwesenheitserkennung deaktivieren
+      enable_absence_detection: Abwesenheitserkennung aktivieren
+      is_running: Läuft
+      fsm_state: FSM-Status
+      promote_task: Aufgabe zur Domäne hochstufen
+
+      document_name_prompt: "Name des neuen Dokuments eingeben:"
+      documents_load_failed: Die Dokumente in diesem Ordner konnten nicht geladen werden.
+      invalid_document_name: Bitte einen gültigen Dateinamen ohne Verzeichnispfad eingeben.
+      document_already_exists: Ein Dokument mit diesem Namen existiert bereits.
+      document_create_failed: Das Dokument konnte nicht erstellt werden.
+      create_md_document: Ein Markdown-Dokument erstellen
+
+    projection_panel:
+      context_menu:
+        rename: Umbenennen
+        create_sub_folder: Neues ordner
+        delete: Löschen
+        move_up: Nach oben schieben
+      dialog:
+        rename_node:
+          title: Umbennen
+          prompt: Neues Name eingeben
+        new_folder:
+          title: Neuer Ordner
+          prompt: Ordnernamen eingeben
+  knowledge:
+    title: Wissen
+    display_panel:
+      context_menu:
+        rename: Umbennen
+        open_document: Dokument Öffnen
+        delete: Löschen
+        move_up: Nach oben verschieben
+        create_sub_folder: Unterordner erstellen
+      dialog:
+        rename_node:
+          title: "Konzept umbennenen"
+          prompt: "Neues Konzept Name eingeben:"
+        add_knowledgebase_folder:
+          title: Konzept hinzufügen
+          prompt: "Name:"
+  tasks:
+    title: Aufgaben
+    tasks_control_panel:
+      btn_start_selected: Ausgewählte Aufgabe starten
+      btn_end_timebox : Zeitfenster beenden
+      lbl_current_state: "Aktueller Zustand: "
+      btn_complete_current_task: Laufende Aufgabe abschließen
+      btn_complete_selected_task: Ausgewählte Aufgabe abschließen
+      btn_select_active: Aktive Aufgabe auswählen
+      lbl_active_task: "Laufende Aufgabe: "
+      lbl_selected: "Selected task: "
+      lbl_domain: "Domain: "
+      dialog:
+        start_selected_button_clicked:
+          title: Error
+          msg: Wählen Sie eine Aufgabe aus, bevor Sie sie starten.
+        complete_active_task:
+          title: Bestätigung
+          msg: Laufende Aufgabe '{active_task_name} ({active_task_id})' abschließen?
+        complete_selected_task:
+          title: Bestätigung
+          msg: Ausgewählte Aufgabe '{selected_task_name} ({selected_task_id})' abschließen?
+    display_panel:
+      context_menu:
+        rename: Umbenennen
+        open_document: Document öffnen
+        create_sub_task: Neue Teilaufgabe
+        start_selected_task: Ausgewählte Aufgabe starten
+        complete_selected_task: Ausgewählte Aufgabe abschließen
+        toggle_absence_detection: "Abwesenheitserkennung umschalten (aktuell: {absence_detection_enabled_on_task})"
+        delete: Löschen
+        set_node_type_wip: "Aufgabentyp einstellen: wip ('work in progress' / In Bearbeitung)"
+        set_node_type_wont_do: "Aufgabentyp einstellen: won't do (wird nicht gemacht)"
+        set_node_type_backlog: "Aufgabentyp einstellen: backlog (Rückstau)"
+        set_node_type_none: "Aufgabentyp entfernen"
+        set_custom_node_type: Benutzerdefinierten Aufgabentyp festlegen
+        change_parent_id: Übergeordnete Aufgaben-ID ändern (current = {current_id}, parent = {parent_id})
+        create_root_task: Neue Hauptaufgabe erstellen
+      dialog:
+        set_custom_node_type:
+          title: Aufgabentyp
+          prompt: "Name des Aufgabentyps:"
+        change_parent_id:
+          title: Übergeordnete Aufgaben-ID ändern
+          prompt: "Neue übergeordnete Aufgaben-ID:"
+        add_task:
+          title: Aufgabe hinzufügen
+          prompt: "Aufgabenname:"
+        set_timezone:
+          title: Zeitzone festlegen
+          prompt: "Ganzzahlige Zeitzonen-ID:"
+        add_projection:
+          title: Ordner hinzufügen
+          prompt: "Name:"
+        delete_task:
+          title: Frage
+          prompt: "Aufgabe löschen: {task_name} {task_id} ?"
+        cannot_delete_task:
+          title: Cannot delete
+          prompt: "Cannot delete task with child tasks"
+        rename_node:
+          title: "Aufgabe umbenennen"
+          prompt: "Neuen Aufgabennamen eingeben:"
+
+  reports:
+    title: Berichte
+    timesheet_tab:
+      title: Stundenzettel
+      label_range: Zeitbereich
+      label_date: Datum
+      label_granularity: Detaillierungsgrad
+      vocab:
+        entries: Einträge
+        total: Gesamt
+        hours: Stunden
+  charts:
+    title: Diagramme
+    common:
+      checkbox_legend: Legende
+      no_data: Keine Daten
+    pie_chart_tab:
+      title: Tortendiagramm
+      label_period: Zeitbereich
+      label_date: Datum
+      btn_refresh: Aktualisieren
+      chart:
+        title: |
+          "{period_type} {date} Aufgabenverteilung"
+          "Gesamtzeit:{total_hours}h {total_minutes}m"
+    line_chart_tab:
+      title: Liniendiagramm
+      label_range: Zeitbereich
+      label_date: Datum
+      label_granularity: Detaillierungsgrad
+      chart:
+        title: "{period_type} Aktivität ({granularity})"
+        ylabel_hours: Stunden
+    bar_chart_tab:
+      title: Balkendiagramm
+      label_range: Zeitbereich
+      label_date: Datum
+      label_granularity: Detaillierungsgrad
+      btn_refresh: Aktualisieren
+      chart:
+        title: "{period_type} Aufgabenverteilung ({granularity})"
+        ylabel_hours: Stunden
+  developer:
+    title: Administrative
+  admin:
+    db_admin:
+      maintenance: Wartung
+      app_testing: Anwendungstests
+      generate_exception: Ausnahme auslösen
+      btn_rebuild_metrics: Metriken neu berechnen
+      btn_domain_reset: Domäne zurücksetzen
+      btn_reset_temporal_normalisation: Zeitliche Normalisierung zurücksetzen
+      btn_repair_database: Offene Timebox- und Zeiteinträge in der Datenbank reparieren
+      btn_patch_database: Datenbank-Patch anwenden
+      btn_delete_marked_records: Markierte Datensätze löschen
+      confirm_domain_reset_normalisation: "Sind Sie sicher, dass Sie eine Domänenzurücksetzung durchführen möchten? Eine Datenbanksicherung wird empfohlen."
+      btn_set_timezone_on_all_records: Zeitzone für alle Datensätze übernehmen
+      confirm_reset_temporal_normalisation: Möchten Sie die zeitliche Normalisierung wirklich zurücksetzen?
+    app_properties_tab:
+      environment_properties:
+        title: Umgebungs Eigenschaften
+        environment: Umgebung
+      app_paths:
+        title: Anwendungspfade
+        app_config : Konfiguration
+        database: Datenbank
+        obsidian_vault: Obsidian-Tresor
+        log_dir: Protokolle
+
+general_terms:
+  range: Zeitfenster
+  date: Datum
+  granularity: Detaillierungsgrad
+  workbook_document: Werkbuch
+  reference_document: Referenz
+  journal_document: Journal
+  error: Fehler
+  warning: Warnung
+
+common:
+  confirm: Bestätigung
+
+dialog:
+  language_selection:
+    app_language:
+      title: App-Sprache auswählen
+    vault_language:
+      title: Vault-Sprache auswählen
+    language: Sprache
+    dialect: Dialekt
+  button:
+    ok: OK
+    cancel: Abbrechen
+  exit:
+    title: Anwendung beenden
+    msg: Das Zeitfenster wird beendet. Status = {state}. Möchten Sie fortfahren?
+  notifications:
+    obsidian_restart_required:
+      title: "Neustart von Obsidian erforderlich"
+      msg: >
+        Kworcs hat einen neuen Obsidian-Tresor hinzugefügt.
+
+        Obsidian wird derzeit ausgeführt und erkennt den neuen Tresor erst,
+        nachdem es geschlossen und neu gestartet wurde.
+
+        Bitte schließen oder starten Sie Obsidian neu und starten Sie
+        anschließend die Kworcs-Aufgabe erneut.
+      btn_close: "Schließen"
+    obsidian_not_installed:
+      title: Obsidian ist nicht installiert
+      msg: |
+        Obsidian ist nicht installiert oder nicht im PATH verfügbar.
+
+        Kworcs verwendet Obsidian, um Notizen in Ihrem Vault zu öffnen.
+
+        Installationsanleitung:
+        - Laden Sie Obsidian von https://obsidian.md herunter.
+        - Installieren Sie es mit Ihrem Paketmanager oder als AppImage.
+
+        Starten Sie Kworcs nach der Installation neu.
+      btn_copy_download_link_title: Download-Link kopieren
+      btn_close: Schließen
+    obsidian_vault_not_configured:
+      title: Obsidian-Vault ist nicht konfiguriert
+      msg: |
+        Der Obsidian-Vault ist nicht konfiguriert.
+
+        Kworcs ist für folgenden Vault konfiguriert:
+
+        {vaultpath}
+
+        Dieser Ordner ist in Obsidian noch nicht als Vault registriert.
+      btn_open_folder: Ordner öffnen
+      btn_copy_path: Pfad kopieren
+      btn_open_obsidian_vault_picker: Vault-Auswahl in Obsidian öffnen
+      btn_close: Schließen
+  uncomplete_task:
+    title: Aufgabe als nicht abgeschlossen markieren
+    prompt: Aufgaben-ID eingeben
+  import_payload_missing:
+    msg: Importdaten fehlen!
+
+fsm_states:
+  idle: inaktiv
+  running: aktiv
+  absent: abwesend
+
+fsm_states_english:
+  idle: idle
+  running: running
+  absent: absent
+
+periods:
+  units:
+    hour: Stunde
+    hours: Stunden
+    day: Tag
+    week: Woche
+    month: Monat
+    quarter: Quartal
+    year: Jahr
+  english_units:
+    hour: hour
+    hours: hours
+    day: day
+    week: week
+    month: month
+    quarter: quarter
+    year: year
+  labels:
+    range: Zeitraum
+    granularity: Granularität
+    date: Datum

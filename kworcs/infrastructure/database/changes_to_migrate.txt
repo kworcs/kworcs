@@ -1,0 +1,21 @@
+added to app_state:
+    ('admin_tab_visible', '0')
+    ('ui_theme', 'nord-light');
+
+added to time_entries:
+	last_pulse_ms INTEGER
+	marked_for_deletion INTEGER NOT NULL DEFAULT 0
+
+added to timeboxes:
+	last_pulse_ms INTEGER
+	marked_for_deletion INTEGER NOT NULL DEFAULT 0
+
+removed from time_entries:
+	DROP COLUMN time_zone;
+
+modified on table tasks
+	renamed tasks table to nodes
+	changed: "node_type TEXT" to "projection_id INTEGER"
+
+added table: projections
+

@@ -1,0 +1,28 @@
+enabled: true
+
+active_profiles:
+  - fsm
+  - normal
+  - missing_day_metrics
+
+profiles:
+
+  fsm:
+    default_level: DEBUG
+    loggers:
+      kworcs.domain.fsm.TaskManagerFSM:
+        enabled: true
+        level: INFO
+
+  normal:
+    default_level: WARNING
+    loggers:
+      kworcs.application.Logging.LogManager:
+        enabled: true
+        level: INFO
+
+  missing_day_metrics:
+    default_level: DEBUG
+    loggers:
+      kworcs.infrastructure.database.repositories.MetricsRepo:
+        level: DEBUG

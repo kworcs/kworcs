@@ -1,0 +1,134 @@
+enabled: true
+
+active_profiles:
+  - knowledgebase
+#  - all
+#  - fsm
+#  - normal
+#  - missing_day_metrics
+
+
+profiles:
+
+  knowledgebase:
+    default_level: DEBUG
+    loggers:
+      kworcs.ui.KnowledgebaseTab.KnowledgebaseTab:
+        enabled: true
+        level: DEBUG
+      kworcs.ui.KnowledgebaseTab.KnowledgebaseTreeContextPanel:
+        enabled: true
+        level: DEBUG
+        kworcs.ui.KnowledgebaseTab.KnowledgebaseTreePanel:
+          enabled: true
+          level: DEBUG
+      kworcs.ui.KnowledgebaseTab.ContextPanel.FolderContextButtonsPanel:
+        enabled: true
+        level: DEBUG
+      kworcs.ui.KnowledgebaseTab.ContextPanel.FolderContextPanel:
+        enabled: true
+        level: DEBUG
+      kworcs.domain.use_cases.obsidian.OpenSelectedKnowledgebaseDocument:
+        enabled: true
+        level: DEBUG
+
+
+  all:
+    default_level: DEBUG
+    loggers:
+      kworcs.*:
+        enabled: true
+        level: DEBUG
+
+  fsm:
+    default_level: DEBUG
+    loggers:
+      kworcs.domain.fsm.TaskManagerFSM:
+        enabled: true
+        level: INFO
+
+  normal:
+    default_level: WARNING
+    loggers:
+      kworcs.application.Logging.LogManager:
+        enabled: true
+        level: INFO
+
+  missing_day_metrics:
+    default_level: DEBUG
+    loggers:
+      kworcs.infrastructure.database.repositories.MetricsRepo:
+        level: DEBUG
+
+#  charts:
+#    default_level: WARNING
+#
+#    loggers:
+#      kworcs.ui.Tabs.Charts.BarChartTab:
+#        enabled: true
+#        level: DEBUG
+#        categories:
+#          - event
+#          - input
+#          - output
+#
+#      kworcs.infrastructure.database.repositories.MetricsRepo:
+#        enabled: true
+#        level: DEBUG
+#        categories:
+#          - input
+#          - output
+#
+#  temporal_normalisation:
+#    default_level: WARNING
+#
+#    loggers:
+#      kworcs.domain.stateless_services.temporal_normalisation:
+#        enabled: true
+#        level: DEBUG
+#        categories:
+#          - lifecycle
+#          - event
+#          - input
+#          - output
+#          - state
+#          - algorithm
+#          - persistence
+#
+#  database:
+#    default_level: WARNING
+#
+#    loggers:
+#      kworcs.infrastructure.database.repositories:
+#        enabled: true
+#        level: DEBUG
+#        categories:
+#          - persistence
+#          - input
+#          - output
+
+
+
+
+
+
+
+
+
+
+
+#enabled: true
+#default_level: INFO
+#
+#loggers:
+#  kworcs.gui.TimesheetTab:
+#    enabled: true
+#    level: DEBUG
+#
+#  kworcs.infrastructure.database.MetricsRepo:
+#    enabled: true
+#    level: DEBUG
+#
+#  kworcs.infrastructure.database.DomainRepo:
+#    enabled: true
+#    level: DEBUG

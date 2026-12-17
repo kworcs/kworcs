@@ -1,0 +1,375 @@
+app:
+  name: Kworcs v{version}
+menu:
+  file:
+    title: File
+    import_text_hierarchy_to_new_root: Import text hierarchy to new root
+    import_text_hierarchy_to_selected_task: Import text hierarchy to selected task
+    export_text_hierarchy: Export text hierarchy
+    uncomplete_task: Un-complete task
+    test_data:
+      title: Test Data
+      ABC123: ABC123
+    settings:
+      title: Settings
+      app_language_settings:
+        title: App language
+      vault_language_settings:
+        title: Vault language
+      theme_settings:
+        title: Theme
+    exit: Exit...
+  recent:
+    title: Recent tasks
+  recent_kb_documents:
+    title: Recent KB documents
+  domain:
+    title: Domain
+  view:
+    title: View
+    show_domain_explorer:
+      title: Show domain explorer
+    show_completed:
+      title: Show completed tasks
+  help:
+    title: Help
+    about:
+      title: About Kworcs
+      app_name: Kworcs
+      app_version: Version {semver_version_string}
+      description_1: Knowledge Work Orchestration System
+      description_2: "Name origin: [K]nowledge [W]ork [Orc]hestration [S]ystem"
+      license_notice: Licensed under the GNU Affero General Public License v3.0
+      license_link: https://www.gnu.org/licenses/agpl-3.0.en.html
+      links:
+        heading: Resources
+        github:
+          text: Github home
+          url: github.com/kworcs/kworcs
+        issues:
+          text: Report an issue
+          url: https://github.com/kworcs/kworcs/issues
+        wiki:
+          text: Wiki
+          url: https://github.com/kworcs/kworcs/wiki
+    admin_settings:
+      title: Admin tab
+tabs:
+  workspace:
+    title: Planning
+    context:
+      documents: Documents
+      properties: Properties
+      path: Path
+      open_tasks: Open tasks
+      closed_tasks: Closed tasks
+      total_tasks: Total tasks
+      operations: Operations
+      new_folder: New sub-domain
+      rename: Rename
+      move_up: Move up
+      add_root_level_task: Add root level task
+      add_root_level_knowledgebase_folder: Add root level knowledgebase folder
+      dissolve_domain: Dissolve domain
+      delete: Delete
+      empty: Empty context
+      status: Status
+      total_time: Total time
+      current_timebox: Current timebox
+      timebox_count: Timebox count
+      time_entry_count: Time entry count
+      complete_task: Complete task
+      open_document: Open document
+      open_workbook_document: Open workbook document
+      open_reference_document: Open reference document
+      open_journal_document: Open journal document
+      create_subtask: Create subtask
+      change_parent: Change parent
+      set_projection: Set projection
+      cut: Cut
+      copy: Copy
+      paste: Paste
+      end_timebox: End timebox
+      start_timebox: Start timebox
+      disable_absence_detection: Disable absence detection
+      enable_absence_detection: Enable absence detection
+      is_running: Is running
+      fsm_state: Fsm state
+      promote_task: Promote task to domain
+
+      document_name_prompt: "Enter a name for the new document:"
+      documents_load_failed: Could not load the documents in this folder.
+      invalid_document_name: Please enter a valid filename without directory paths.
+      document_already_exists: A document with this name already exists.
+      document_create_failed: Could not create the document.
+      create_md_document: Create a markdown document
+
+    projection_panel:
+      context_menu:
+        rename: Rename
+        create_sub_folder: New folder
+        delete: Delete
+        move_up: Move up
+
+      dialog:
+        rename_node:
+          title: Rename
+          prompt: Enter new name
+        new_folder:
+          title: New folder
+          prompt: Enter name
+  knowledge:
+    title: Knowledgebase
+    display_panel:
+      context_menu:
+        rename: Rename
+        open_document: Open document
+        delete: Delete
+        create_sub_folder: New folder
+        move_up: Move up
+
+      dialog:
+        rename_node:
+          title: "Rename KnowledgebaseFolder"
+          prompt: "Enter new knowledgebase_folder name:"
+        add_knowledgebase_folder:
+          title: Add knowledgebase_folder / knowledge element
+          prompt: "Name:"
+
+  tasks:
+    title: Tasks
+    tasks_control_panel:
+      btn_start_selected: Start selected
+      btn_end_timebox: End timebox
+      lbl_current_state: "Current state: "
+      btn_complete_current_task: Complete current task
+      btn_complete_selected_task: Complete selected task
+      btn_select_active: Select active task
+      lbl_active_task: "Active task: "
+      lbl_selected: "Selected task: "
+      lbl_domain: "Domain: "
+      dialog:
+        start_selected_button_clicked:
+          title: Error
+          msg: Select task before starting selected.
+        complete_active_task:
+          title: Confirmation
+          msg: Complete active task '{active_task_name} ({active_task_id})'?
+        complete_selected_task:
+          title: Confirmation
+          msg: Complete selected task '{selected_task_name} ({selected_task_id})'?
+    display_panel:
+      context_menu:
+        rename: Rename
+        open_document: Open document
+        create_sub_task: Create sub task
+        start_selected_task: Start selected task
+        complete_selected_task: Complete selected task
+        toggle_absence_detection: "Toggle absence detection on this task (currently: {absence_detection_enabled_on_task})"
+        delete: Delete
+        set_node_type_wip: "Set node_type: wip (work in progress)"
+        set_node_type_wont_do: "Set node_type: won't do"
+        set_node_type_backlog: "Set node_type: backlog"
+        set_node_type_none: "Set node_type: none"
+        set_custom_node_type: Set custom node_type
+        change_parent_id: Change parent id (current = {current_id}, parent = {parent_id})
+        create_root_task: Create new top-level task
+      dialog:
+        set_custom_node_type:
+          title: Node_type
+          prompt: "Node_type name:"
+        change_parent_id:
+          title: Change parent id
+          prompt: "New parent id:"
+        add_task:
+          title: Add node
+          prompt: "Name:"
+        set_timezone:
+          title: Set timezone
+          prompt: "Timezone integer ID:"
+        add_projection:
+          title: Add projection
+          prompt: "Name:"
+        delete_task:
+          title: Question
+          prompt: "Delete task: {task_name} {task_id} ?"
+        cannot_delete_task:
+          title: Cannot delete
+          prompt: "Cannot delete task with child tasks"
+        rename_node:
+          title: "Rename Task"
+          prompt: "Enter new task name:"
+
+  reports:
+    title: Reports
+    timesheet_tab:
+      title: Timesheet
+      label_range: Range
+      label_date: Date
+      label_granularity: Granularity
+      vocab:
+        entries: entries
+        total: total
+        hours: hours
+  charts:
+    title: Charts
+    common:
+      checkbox_legend: Legend
+      no_data: No data
+    pie_chart_tab:
+      title: Pie chart
+      label_period: Period
+      label_date: Date
+      btn_refresh: Refresh
+      chart:
+        title: |
+          "{period_type} {date} Task Distribution"
+          "total:{total_hours}h {total_minutes}m"
+    line_chart_tab:
+      title: Line chart
+      label_range: Range
+      label_date: Date
+      label_granularity: Granularity
+      chart:
+        title: "{period_type} Activity ({granularity})"
+        ylabel_hours: Hours
+    bar_chart_tab:
+      title: Bar chart
+      label_range: Range
+      label_date: Date
+      label_granularity: Granularity
+      btn_refresh: Refresh
+      chart:
+        title: "{period_type} Task distribution ({granularity})"
+        ylabel_hours: Hours
+  developer:
+    title: Admin
+  admin:
+    db_admin:
+      maintenance: Maintenance
+      app_testing: App testing
+      generate_exception: Generate exception
+      btn_rebuild_metrics: Rebuild Metrics
+      btn_domain_reset: Domain reset
+      btn_reset_temporal_normalisation: Reset Temporal Normalisation
+      btn_repair_database: Repair open timebox and time entry records in database
+      btn_patch_database: Patch database
+      btn_delete_marked_records: Delete marked records
+      btn_set_timezone_on_all_records: Set timezone on all records
+      confirm_domain_reset_normalisation: Are you sure you want to perform a domain reset? A database backup is recommended.
+      confirm_reset_temporal_normalisation: Are you sure you want to reset temporal normalisation?
+    app_properties_tab:
+      environment_properties:
+        title: Environment properties
+        environment: Environment
+      app_paths:
+        title: Application paths
+        app_config : AppConfig
+        database: Database
+        obsidian_vault: Obsidian Vault
+        log_dir: Logs
+
+general_terms:
+  range: Range
+  date: Date
+  granularity: Granularity
+  workbook_document: Workbook
+  reference_document: Reference
+  journal_document: Journal
+  error: Error
+  warning: Warning
+common:
+  confirm: Confirmation
+
+dialog:
+  language_selection:
+    app_language:
+      title: Select app language
+    vault_language:
+      title: Select vault language
+    language: Language
+    dialect: Dialect
+  button:
+    ok: OK
+    cancel: Cancel
+  exit:
+    title: Exit Application
+    msg: Timebox will be ended. State = {state}. Continue?
+  notifications:
+
+    obsidian_restart_required:
+      title: "Restart Obsidian required"
+      msg: >
+        Kworcs has added a new Obsidian vault.
+        
+        Obsidian is currently running and cannot detect the new vault
+        until it is closed/restarted.
+        
+        Please close or restart Obsidian, then start the Kworcs task again.
+      btn_close: "Close"
+
+    obsidian_not_installed:
+      title: Obsidian not installed
+      msg: |
+        Obsidian is not installed or not available in PATH.
+  
+        Kworcs requires Obsidian to open notes in your vault.
+  
+        Install instructions:
+        - Download from https://obsidian.md
+        - Install using your system package manager or AppImage
+  
+        After installation, restart Kworcs.
+      btn_copy_download_link_title: Copy download link
+      btn_close: "Close"
+    obsidian_vault_not_configured:
+      title: Obsidian vault not configured
+      msg: |
+        Obsidian vault is not configured."
+  
+        Kworcs is configured to use:
+        
+        {vaultpath}
+  
+        This folder is not registered as a vault in Obsidian yet.
+      btn_open_folder: Open folder
+      btn_copy_path: Copy path
+      btn_open_obsidian_vault_picker: Open Obsidian vault picker
+      btn_close: Close
+  uncomplete_task:
+    title: Un-complete task
+    prompt: Enter task ID
+  import_payload_missing:
+    msg: Import data missing!
+
+fsm_states:
+  idle: idle
+  running: running
+  absent: absent
+
+fsm_states_english:
+  idle: idle
+  running: running
+  absent: absent
+
+periods:
+  units:
+    hour: hour
+    hours: hours
+    day: day
+    week: week
+    month: month
+    quarter: quarter
+    year: year
+  english_units:
+    hour: hour
+    hours: hours
+    day: day
+    week: week
+    month: month
+    quarter: quarter
+    year: year
+  labels:
+    range: Range
+    granularity: Granularity
+    date: Date

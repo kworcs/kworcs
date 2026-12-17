@@ -1,0 +1,372 @@
+app:
+  name: Kworcs v{version}
+menu:
+  file:
+    title: Datei
+    import_text_hierarchy_to_new_root: Texthierarchie als neie Wurz importiere
+    import_text_hierarchy_to_selected_task: Texthierarchie zu ausgewählte Aufgabe importieren
+    export_text_hierarchy: Texthierarchie exportiere
+    uncomplete_task: Uffgab als net fertig markiere
+    test_data:
+      title: Testdaade
+      ABC123: ABC123
+    settings:
+      title: Einstellunge
+      app_language_settings:
+        title: App Schprooch
+      vault_language_settings:
+        title: Vault Schprooch
+      theme_settings:
+        title: Farbpalette
+    exit: Zumache...
+  recent:
+    title: Zuletzt gebrauchte Aufgabe
+  recent_kb_documents:
+    title: Letzte Wissensbank-Dokumente
+  domain:
+    title: Domain
+  view:
+    title: Ansicht
+    show_domain_explorer:
+      title: Domäne-Übersicht aanzeige
+    show_completed:
+      title: Abgeschlossene Aufgawe aanzeige
+  help:
+    title: Hilf
+    about:
+      title: Iwwer Kworcs
+      app_name: Kworcs
+      app_version: Version {semver_version_string}
+      description_1: E Denkhilf fer Leut, die mit'm Kopp schaffe
+      description_2: "Namensherkunft: [K]nowledge [W]ork [Orc]hestration [S]ystem"
+      license_notice: Lizenziert unner de GNU Affero General Public License v3.0
+      license_link: https://www.gnu.org/licenses/agpl-3.0.en.html
+      links:
+        heading: Ressource
+        github:
+          text: GitHub-Heimatseit
+          url: github.com/kworcs/kworcs
+        issues:
+          text: Problem melde
+          url: https://github.com/kworcs/kworcs/issues
+        wiki:
+          text: Wiki
+          url: https://github.com/kworcs/kworcs/wiki
+    admin_settings:
+      title: Administratives Tab
+tabs:
+  workspace:
+    title: Plannung
+    context:
+      documents: Dokumente
+      properties: Eischafte
+      path: Pfad
+      open_tasks: Offene Aufgabe
+      closed_tasks: Abgschlossne Aufgabe
+      total_tasks: Aufgabe insgesammt
+      operations: Aktione
+      new_folder: Neier Ordner
+      rename: Umbenenne
+      move_up: Nooch owe verschiewe
+      add_root_level_task: Aufgabe zur Stammebene hinzufüge
+      add_root_level_knowledgebase_folder: Ordner ganz obe in de Wissenssammlung dazudue
+      dissolve_domain: Domäne ufflööse
+      delete: Lösche
+      empty: Leerer Kontext
+      status: Status
+      total_time: Gsamtzeit
+      current_timebox: Aktuelli Timebox
+      timebox_count: Anzahl Timeboxe
+      time_entry_count: Anzahl Zeiteinträsch
+      complete_task: Aufgab abschliesse
+      open_document: Dokument uffmache
+      open_workbook_document: Arbeitsbuch Dokument uffmache
+      open_reference_document: Referenze Dokument uffmache
+      open_journal_document: Tagesbuch Dokument uffmache
+      create_subtask: Unteraufgab erstelle
+      change_parent: Iwwergeordnets Element ändere
+      set_projection: Projektion festlee
+      cut: Ausschneide
+      copy: Kopiere
+      paste: Einfüge
+      end_timebox: Timebox beende
+      start_timebox: Timebox starte
+      disable_absence_detection: Abwesenheitserkennung ausschalte
+      enable_absence_detection: Abwesenheitserkennung einschalte
+      is_running: Läuft
+      fsm_state: FSM-Status
+      promote_task: Ufgab zur Domän nuffstufe
+
+      document_name_prompt: Wie soll des neie Dokument haaße?
+      documents_load_failed: Die Dokumente in dem Ordner hawwe net gelade werre kenne.
+      invalid_document_name: Gebb en gültiche Dateiname ei, ohne Verzeichnispfad.
+      document_already_exists: Es gibt schun en Dokument mit dem Name.
+      document_create_failed: Des Dokument hot net erstellt werre kenne.
+      create_md_document: En Markdown-Dokument erstelle
+
+    projection_panel:
+      context_menu:
+        rename: Umbenenne
+        create_sub_folder: Neues ordner
+        delete: Lösche
+        move_up: Nuffschiebe
+      dialog:
+        rename_node:
+          title: Umbenne
+          prompt: Neues Name eingebe
+        new_folder:
+          title: Neier Ordner
+          prompt: Ordnername eingebe
+  knowledge:
+    title: Wisse
+    display_panel:
+      context_menu:
+        rename: Umbennen
+        open_document: Dokument Öffnen
+        delete: Lösche
+        move_up: Nuffschiebe
+        create_sub_folder: En Unnerordner aanleje
+      dialog:
+        rename_node:
+          title: "Konzept umbennene"
+          prompt: "Neues Konzept Name eingebe:"
+        add_knowledgebase_folder:
+          title: Konzept hinzufüge
+          prompt: "Name:"
+  tasks:
+    title: Uffgawe
+    tasks_control_panel:
+      btn_start_selected: Ausgsuchdi Uffgab schdarde
+      btn_end_timebox: Zeidfenschter beende
+      lbl_current_state: "Aktueller Schdand: "
+      btn_complete_current_task: Laufendi Uffgab ferdisch mache
+      btn_complete_selected_task: Ausgsuchdi Uffgab ferdisch mache
+      btn_select_active: Aktivi Aufgab auswähle
+      lbl_active_task: "Laufendi Uffgab: "
+      lbl_selected: "Selected task: "
+      lbl_domain: "Domain: "
+      dialog:
+        start_selected_button_clicked:
+          title: Fehler
+          msg: Such erschd e Uffgab aus, bevor de se schdardsch.
+        complete_active_task:
+          title: Bisch sicher?
+          msg: Laufendi Uffgab '{active_task_name} ({active_task_id})' ferdisch mache?
+        complete_selected_task:
+          title: Bisch sicher?
+          msg: Ausgsuchdi Uffgab '{selected_task_name} ({selected_task_id})' ferdisch mache?
+    display_panel:
+      context_menu:
+        rename: Umbenenne
+        open_document: Dokumänt uffmache
+        create_sub_task: Neii Teiluffgab
+        start_selected_task: Ausgsuchdi Uffgab schdarde
+        complete_selected_task: Ausgsuchdi Uffgab ferdisch mache
+        toggle_absence_detection: "Abwesenheitserkennung umschalde (aktuell: {absence_detection_enabled_on_task})"
+        delete: Wegmache
+        set_node_type_wip: "Uffgabedibb setze: wip ('work in progress' / in Bearbeitung)"
+        set_node_type_wont_do: "Uffgabedibb setze: won't do (werd net gemacht)"
+        set_node_type_backlog: "Uffgabedibb setze: backlog (Rückstand)"
+        set_node_type_none: "Uffgabedibb entferne"
+        set_custom_node_type: Eigene Uffgabedibb setze
+        change_parent_id: Übergeordnede Uffgab-ID ändere (aktuell = {current_id}, Elter = {parent_id})
+        create_root_task: Nei Hauptuffgab aaleje
+      dialog:
+        set_custom_node_type:
+          title: Uffgabedibb
+          prompt: "Name vum Uffgabedibb:"
+        change_parent_id:
+          title: Übergeordnede Uffgab-ID ändere
+          prompt: "Neii übergeordnede Uffgab-ID:"
+        add_task:
+          title: Uffgab dezu mache
+          prompt: "Uffgabename:"
+        set_timezone:
+          title: Zeitzon feschtleje
+          prompt: "Ganzahlige Zeitzon-ID:"
+        add_projection:
+          title: Ordner hinzufüge
+          prompt: "Name:"
+        delete_task:
+          title: Frooch
+          prompt: "Uffgab lösche: {task_name} {task_id} ?"
+        cannot_delete_task:
+          title: Cannot delete
+          prompt: "Cannot delete task with child tasks"
+        rename_node:
+          title: "Uffgab umbenenne"
+          prompt: "Neie Uffgabename eiigebe:"
+
+  reports:
+    title: Berischde
+    timesheet_tab:
+      title: Schdunnezettel
+      label_range: Zeidbereich
+      label_date: Daddum
+      label_granularity: Genauigkeit
+      vocab:
+        entries: Indräch
+        total: Gsammd
+        hours: Schdunne
+  charts:
+    title: Diagramm
+    common:
+      checkbox_legend: Legende
+      no_data: Kää Daten
+    pie_chart_tab:
+      title: Tortediagramm
+      label_period: Zeidbereich
+      label_date: Daddum
+      btn_refresh: Nohziehe
+      chart:
+        title: |
+          "{period_type} {date} Uffgabe-Verdelung"
+          "insgsamt: {total_hours} Schd. {total_minutes} Min."
+    line_chart_tab:
+      title: Liniediagramm
+      label_range: Zeidbereich
+      label_date: Daddum
+      label_granularity: Genauigkeit
+      chart:
+        title: "{period_type} Aktivität ({granularity})"
+        ylabel_hours: Schdunne
+    bar_chart_tab:
+      title: Balgediagramm
+      label_range: Zeidbereich
+      label_date: Daddum
+      label_granularity: Genauigkeit
+      btn_refresh: Nohziehe
+      chart:
+        title: "{period_type} Uffgabe-Verdelung ({granularity})"
+        ylabel_hours: Schdunne
+  developer:
+    title: Administrative
+  admin:
+    db_admin:
+      maintenance: Wartung
+      app_testing: Anwendungs-Tests
+      generate_exception: Ausnahme auslöse
+      btn_rebuild_metrics: Metrike nei berechne
+      btn_domain_reset: Domäne zericksetze
+      btn_reset_temporal_normalisation: Zeitnormalisierung z'ricksetze
+      btn_repair_database: Offene Timeboxe un Zeiteiträäsch in de Datebank repariere
+      btn_patch_database: Datebank-Patch anwende
+      btn_delete_marked_records: Markierte Date sätze lösche
+      confirm_domain_reset_normalisation: "Sinn Sie sicher, dass Sie e Domäne-Zuricksetzung mache wolle? E Datenbank-Sicherung wär empfehlenswert."
+      btn_set_timezone_on_all_records: Zeitzon fer alle Datensätz iwwernehme
+      confirm_reset_temporal_normalisation: Bisch de sicher, dass'd die Zeitnormalisierung z'ricksetze willsch?
+    app_properties_tab:
+      environment_properties:
+        title: Eijeschafte vun de Umgeebung
+        environment: Umgeebung
+      app_paths:
+        title: Anwendungs-Pfade
+        app_config: Konfiguration
+        database: Datebank
+        obsidian_vault: Obsidian-Tresor
+        log_dir: Log-Dateie
+
+general_terms:
+  range: Zeidfenschter
+  date: Daddum
+  granularity: Genauigkeit
+  workbook_document: Werkbuch
+  reference_document: Referenz
+  journal_document: Journal
+  error: Fehler
+  warning: Warnung
+
+common:
+  confirm: Bestädigung
+
+dialog:
+  language_selection:
+    app_language:
+      title: App-Sprooch auswähle
+    vault_language:
+      title: Vault-Sprooch auswähle
+    language: Sprooch
+    dialect: Mundart
+  button:
+    ok: Jo
+    cancel: Abbreche
+  exit:
+    title: Anwendung beänne
+    msg: Des Zeitfenschter werd beännt. Status = {state}. Willsch weitermache?
+  notifications:
+    obsidian_restart_required:
+      title: "Obsidian muss nei gstartet werrn"
+      msg: >
+        Kworcs hot en neie Obsidian-Tresor hinzugefügt.
+
+        Obsidian leeft grad un kann de neie Tresor erscht erkenne,
+        wann's zugemacht un nei gstartet wurd.
+
+        Mach Obsidian bitte zu oder start's nei,
+        un start dann die Kworcs-Uffgab noch emol.
+      btn_close: "Zumache"
+    obsidian_not_installed:
+      title: Obsidian is net installiert
+      msg: |
+        Obsidian is net installiert oder im PATH net verfiechbar.
+  
+        Kworcs benutzt Obsidian, fer Notize im Workbook uffzumache.
+  
+        So installiersch's:
+        - Lad Obsidian vun https://obsidian.md runner.
+        - Installiers mit de Paketmanager oder als AppImage.
+  
+        Starte Kworcs nooch de Installation nei.
+      btn_copy_download_link_title: Download-Link kopiere
+      btn_close: Zumache
+    obsidian_vault_not_configured:
+      title: Obsidian-Workbook is net konfiguriert
+      msg: |
+        Des Obsidian-Workbook is noch net konfiguriert.
+  
+        Kworcs is fer des Workbook do konfiguriert:
+  
+        {vaultpath}
+  
+        De Ordner is in Obsidian noch net als Workbook registriert.
+      btn_open_folder: Ordner uffmache
+      btn_copy_path: Pfad kopiere
+      btn_open_obsidian_vault_picker: Workbook-Auswahl in Obsidian uffmache
+      btn_close: Zumache
+  uncomplete_task:
+    title: Uffgab als net ferdisch markiere
+    prompt: Uffgabe-ID agewwe
+  import_payload_missing:
+    msg: Importdate fehle!
+
+fsm_states:
+  idle: Nix am Schaffe
+  running: Am Schaffe
+  absent: Nett do
+
+fsm_states_english:
+  idle: idle
+  running: running
+  absent: absent
+
+periods:
+  units:
+    hour: Schdunn
+    hours: Schdunne
+    day: Dach
+    week: Woch
+    month: Monaad
+    quarter: Quaddal
+    year: Johr
+  english_units:
+    hour: hour
+    hours: hours
+    day: day
+    week: week
+    month: month
+    quarter: quarter
+    year: year
+  labels:
+    range: Zeidraum
+    granularity: Genauigkeit
+    date: Daddum

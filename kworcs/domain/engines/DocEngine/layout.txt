@@ -1,0 +1,28 @@
+documents/
+    domain/
+        document.py
+        document_type.py
+        document_format.py
+        content/
+            document_content.py
+            heading.py
+            paragraph.py
+
+    application/
+        document_manager.py
+        document_type_manager.py
+        document_format_manager.py
+        application_manager.py
+
+    handlers/
+        types/
+            workbook_handler.py
+            reference_handler.py
+
+        formats/
+            markdown_handler.py
+            odt_handler.py
+
+        applications/
+            obsidian_application.py
+            libreoffice_application.py

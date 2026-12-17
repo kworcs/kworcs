@@ -1,0 +1,8 @@
+class StartSelectedTaskRequested: pass
+class StartSelectedScheduleTimeboxRequested: pass
+class CompleteCurrentAndStartSelectedTaskRequested: pass
+class TimeboxExpiredRequested: pass
+class EndTaskTimeboxRequested: pass
+class CompleteCurrentTaskRequested: pass
+class AbsentRequested: pass
+class ResumeFromAbsentRequested: pass

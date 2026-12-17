@@ -1,0 +1,51 @@
+[project]
+name = "Kworcs"
+
+dynamic = ["version"]
+
+dependencies = [
+    "PyYAML>=6.0",
+    "transitions>=0.9.3",
+    "ttkbootstrap==2.2.0",
+    "punq>=0.7.0",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[tool.setuptools.dynamic]
+version = {attr = "kworcs.__version__.__version__"}
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.1"
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=9.0.1"
+]
+
+[project.scripts]
+kwg           = "kworcs.infrastructure.entrypoints.gui_entrypoint:main"
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-data]
+kworcs = [
+    "Tkinter/icons/hicolor/*/*.png",
+    "infrastructure/database/migrations/*.sql",
+    "infrastructure/config/app/app_config.yml",
+    "infrastructure/config/app/log_config.yml",
+    "infrastructure/config/stage/app_config.yml",
+    "infrastructure/config/stage/log_config.yml",
+    "application/i18n/*.yml",
+    "application/i18n/*/*.yml",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["kworcs*"]

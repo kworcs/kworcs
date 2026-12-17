@@ -1,0 +1,44 @@
+# landau.yml
+# Regional dialect transformer:
+# pfalz.yml -> Landau / Vorderpfalz variant
+
+phrases:
+
+  "E Denkhilf fer Leut, die mit'm Kopp schaffe":
+    "E Denkhilf fer Leit, die mit'm Kopp schaffe"
+
+  "Such erschd e Uffgab aus, bevor de se schdardsch.":
+    "Such erscht e Uffgab aus, bevor de se schdardsch."
+
+  "Willsch weitermache?":
+    "Will’sch weitermache?"
+
+  "Des Zeidfenschter werd zugemacht.":
+    "Des Zeidfenschter werd zugmacht."
+
+
+words:
+
+  # personal / grammar
+  Leut: Leit
+  vum: vom
+
+  # task vocabulary
+  Uffgab: Uffgaab
+  Uffgawe: Uffgaabe
+  Teiluffgab: Teiluffgaab
+
+  Uffgabename: Uffgaabename
+  Uffgabedibb: Uffgaabedibb
+
+  ausgsuchdi: ausgesuchdi
+  Ausgsuchdi: Ausgesuchdi
+
+  ferdisch: ferdich
+
+  dezu: derzu
+
+  wegmache: fortmache
+
+  # verbs
+  eiigebe: eingebe

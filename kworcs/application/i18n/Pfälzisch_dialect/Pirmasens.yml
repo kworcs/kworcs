@@ -1,0 +1,61 @@
+# pirmasens.yml
+# Regional dialect transformer:
+# pfalz.yml -> Pirmasens / Südwestpfalz variant
+
+phrases:
+
+  "E Denkhilf fer Leut, die mit'm Kopp schaffe":
+    "E Denkhilf fer Leit, wo mit'm Kopp schaffe"
+
+  "Such erschd e Uffgab aus, bevor de se schdardsch.":
+    "Such erscht e Uffgab aus, bevor de se schdardsch."
+
+  "Willsch weitermache?":
+    "Willsch weider mache?"
+
+  "Des Zeidfenschter werd zugemacht.":
+    "Des Zeidfenschter werd zugmacht."
+
+  "Uffgab als net fertig markiere":
+    "Uffgab als net ferdich markiere"
+
+
+words:
+
+  Leut: Leit
+
+  die: wo
+
+  Uffgab: Uffgaab
+  Uffgawe: Uffgaabe
+
+  Teiluffgab: Deiluffgab
+
+  Uffgabedibb: Uffgabedibb
+
+  ausgsuchdi: ausgesuchdi
+  Ausgsuchdi: Ausgesuchdi
+
+  ferdisch: ferdich
+
+  dezu: derzu
+
+  wegmache: wechmache
+
+  weitermache: weider mache
+
+  Beenden: Uffhöre
+
+  Zeidfenschter: Zeidfesnschter
+
+  Zeidbereich: Zeidberich
+
+  Johr: Jahr
+
+  Monaad: Monat
+
+  Gsammd: Gsammt
+
+  Nohziehe: Nochziehe
+
+  Frooch: Froch

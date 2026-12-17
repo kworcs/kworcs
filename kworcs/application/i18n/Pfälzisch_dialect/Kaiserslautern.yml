@@ -1,0 +1,61 @@
+# kaiserslautern.yml
+# Regional dialect transformer:
+# pfalz.yml -> Kaiserslautern / Westpfalz variant
+
+phrases:
+
+  "E Denkhilf fer Leut, die mit'm Kopp schaffe":
+    "E Denkhilf fer Leit, wo mit'm Kopp schaffe"
+
+  "Such erschd e Uffgab aus, bevor de se schdardsch.":
+    "Such erschd e Uffgab aus, bevor de se schdardsch."
+
+  "Willsch weitermache?":
+    "Willst weider mache?"
+
+  "Des Zeidfenschter werd zugemacht.":
+    "Des Zeidfenschter werd zugmacht"
+
+  "Uffgab als net fertig markiere":
+    "Uffgab als net ferdich markiere"
+
+
+words:
+
+  Leut: Leit
+
+  die: wo
+
+  Uffgab: Uffgaab
+  Uffgawe: Uffgaabe
+
+  Teiluffgab: Teiluffgaab
+
+  ausgsuchdi: ausgesuchdi
+  Ausgsuchdi: Ausgesuchdi
+
+  ferdig: ferdich
+
+  ferdisch: ferdich
+
+  dezu: derzu
+
+  wegmache: wechmache
+
+  mache: mache
+
+  weitermache: weider mache
+
+  Beenden: Uffhöre
+
+  Zumache: Zumache
+
+  Zeidfenschter: Zeidfesnschter
+
+  Zeidbereich: Zeidberich
+
+  Gsammd: Gsammt
+
+  Nohziehe: Nochziehe
+
+  Frooch: Froch

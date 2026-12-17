@@ -1,0 +1,8 @@
+site_name: Kworcs Documentation
+
+nav:
+  - Home: README.md
+  - Quick Start Guide: quick-start-guide.md
+
+theme:
+  name: material

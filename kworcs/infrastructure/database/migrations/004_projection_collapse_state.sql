@@ -1,0 +1,2 @@
+ALTER TABLE projections
+ADD COLUMN is_collapsed INTEGER NOT NULL DEFAULT 0;

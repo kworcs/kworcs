@@ -1,0 +1,45 @@
+# annweiler.yml
+# Regional dialect transformer:
+# pfalz.yml -> Annweiler / Wasgau variant
+
+phrases:
+
+  "E Denkhilf fer Leut, die mit'm Kopp schaffe":
+    "E Denkhilf fer Leid, wo mit'm Kopp schaffe"
+
+  "Ausgsuchdi Uffgab schdarde":
+    "Ausgesuchdi Uffgab schdarde"
+
+  "Ausgsuchdi Uffgab ferdisch mache":
+    "Ausgesuchdi Uffgab ferdisch mache"
+
+  "Laufendi Uffgab ferdisch mache":
+    "Laufendi Uffgab ferdich mache"
+
+  "Such erschd e Uffgab aus, bevor de se schdardsch.":
+    "Such erschd e Uffgab aus, bevor de se schdardsch."
+
+
+words:
+
+  Leut: Leid
+
+  die: wo
+
+  Uffgab: Uffgaab
+  Uffgawe: Uffgaabe
+
+  Teiluffgab: Deiluffgab
+
+  Uffgabename: Uffgaabename
+
+  ausgsuchdi: ausgesuchdi
+  Ausgsuchdi: Ausgesuchdi
+
+  dezu: derzu
+
+  wegmache: wechmache
+
+  Zeidfenschter: Zeidfesnschter
+
+  Nohziehe: Nochziehe
