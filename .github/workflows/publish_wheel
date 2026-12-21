@@ -1,0 +1,48 @@
+
+name: Build, test and publish wheel
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wheel:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build wheel
+        run: |
+          python -m pip install build
+          python -m build --wheel --outdir dist
+
+      - name: Create test environment
+        run: |
+          python -m venv .venv-test
+          .venv-test/bin/python -m pip install --upgrade pip
+          .venv-test/bin/python -m pip install "pytest>=9.0.1"
+          .venv-test/bin/python -m pip install dist/*.whl
+
+      - name: Run regression tests
+        run: |
+          cd "$RUNNER_TEMP"
+          "$GITHUB_WORKSPACE/.venv-test/bin/python" -m pytest "$GITHUB_WORKSPACE/test"
+
+      - name: Publish wheel artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kworcs-wheel
+          path: dist/*.whl
+          if-no-files-found: error
+          retention-days: 14
