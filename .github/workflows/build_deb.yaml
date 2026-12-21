@@ -1,0 +1,88 @@
+name: Build and release Kworcs
+
+#on:
+#  push:
+#    tags:
+#      - "v*"
+on:
+  push:
+    branches:
+      - release/0.1.0
+  workflow_dispatch:
+
+#permissions:
+#  contents: write
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install build
+
+      # ------------------------------------------------
+      # Build wheel
+      # ------------------------------------------------
+
+      - name: Build wheel
+        run: |
+          python -m build --wheel
+
+      - name: Validate wheel
+        run: |
+          python -m zipfile -t dist/*.whl
+
+      # ------------------------------------------------
+      # Build Debian package from the wheel
+      # ------------------------------------------------
+
+      - name: Build Debian package
+        run: |
+          WHEEL=$(find dist -maxdepth 1 -name '*.whl' -print -quit)
+          chmod +x packaging/deb/build.sh
+          packaging/deb/build.sh "$WHEEL"
+
+      - name: Validate Debian package
+        run: |
+          DEB=$(find dist -maxdepth 1 -name '*.deb' -print -quit)
+          dpkg-deb --info "$DEB"
+          dpkg-deb --contents "$DEB"
+
+      # ------------------------------------------------
+      # Preserve build artifacts
+      # ------------------------------------------------
+
+#      - name: Upload build artifacts
+#        uses: actions/upload-artifact@v4
+#        with:
+#          name: kworcs-linux-release
+#          path: |
+#            dist/*.whl
+#            dist/*.deb
+
+      # ------------------------------------------------
+      # Publish GitHub release
+      # ------------------------------------------------
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            dist/*.whl \
+            dist/*.deb \
+            --generate-notes
