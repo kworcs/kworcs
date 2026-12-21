@@ -21,6 +21,7 @@ reports/
 
 # IDE
 .idea/
+.run
 
 # Application data
 timer_data/
