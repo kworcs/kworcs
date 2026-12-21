@@ -3,6 +3,8 @@ name: Build, test and publish wheel
 
 on:
   push:
+    branches:
+      - '**'
   pull_request:
   workflow_dispatch:
 
